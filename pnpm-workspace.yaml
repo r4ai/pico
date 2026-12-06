@@ -19,7 +19,7 @@ overrides:
   # Keep Miniflare on the patched undici 7.x release.
   miniflare>undici: 7.30.1
   # Target the affected versions; retain major versions for ws.
-  cross-spawn@7: 7.1.0
+  cross-spawn@7: 7.1.1
   ws@7: 7.5.14
   ws@8: 8.23.0
   glob@13: 14.0.6
